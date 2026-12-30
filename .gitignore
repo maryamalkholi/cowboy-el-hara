@@ -1,0 +1,33 @@
+# Folders Unity makes by itself
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Code editor files
+.vs/
+.vscode/
+.idea/
+.plastic/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Builds and packages
+*.apk
+*.aab
+*.unitypackage
+
+# Synty art: free to download, but not allowed to be shared here
+/Assets/Synty/
+/Assets/Synty.meta
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
